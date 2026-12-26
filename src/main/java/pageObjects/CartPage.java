@@ -36,7 +36,7 @@ public class CartPage extends AbstartComponents {
 	
 	public void selectProductToBuy(String product)
 	{
-		//sample test to push to git hub
+		
 		WebElement cartEle = cartProducts.stream()
 				.filter(s -> s.findElement(By.cssSelector("h3")).getText().equalsIgnoreCase(product)).findFirst()
 				.orElse(null);
