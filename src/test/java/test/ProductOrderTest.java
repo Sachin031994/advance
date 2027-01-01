@@ -31,6 +31,7 @@ public class ProductOrderTest extends TestBase {
 		pageObjectManager.getCartPage().selectCountry();
 		pageObjectManager.getCartPage().placeOrder();
 		pageObjectManager.getCartPage().logout();
+		pageObjectManager.getCartPage().logout();
 
 	}
 	
